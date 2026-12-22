@@ -4,7 +4,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=130&section=header&text=Saoussan&fontSize=52&fontColor=ffffff&fontAlignY=62&desc=Data%20Scientist%20·%20Data%20Analyst%20·%20AI%20Engineer%20·%20ML%20Engineer&descSize=17&descAlignY=85&descFontColor=c4b5fd" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Saoussan&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20·%20Data%20Analyst%20·%20AI%20Engineer%20·%20ML%20Engineer&descSize=18&descAlignY=60&descFontColor=e9d5ff" width="100%"/>
+
+<a href="https://github.com/Suzann-el"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1800&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=De+la+donn%C3%A9e+brute+%C3%A0+l'application+d%C3%A9ploy%C3%A9e;Mod%C3%A8les+de+risque%2C+fraude+et+pr%C3%A9vision;Agents+LLM+%C2%B7+RAG+%C2%B7+MLOps;Un+mod%C3%A8le+honn%C3%AAte+vaut+mieux+qu'un+score+flatteur" alt="Typing animation"/></a>
+
+<br>
+
+![Open to work](https://img.shields.io/badge/🟢%20Open%20to%20work-CDI%20Data%20·%20IA-34d399?style=for-the-badge&labelColor=0d1117)
+![Paris](https://img.shields.io/badge/📍%20Paris-hybride-a78bfa?style=for-the-badge&labelColor=0d1117)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=60a5fa)](https://linkedin.com/in/saoussan-e-573546254)
 
 ![Visitors](https://komarev.com/ghpvc/?username=Suzann-el&color=7c3aed&style=flat-square&label=Visiteurs)
 
@@ -12,47 +20,57 @@
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 👩‍💻 À propos
 
-### 👩‍💻 À propos
-
-Profil **hybride** : à la croisée de la Data Science, de la Data Analyse, de l'IA et du Machine Learning engineering. Je suis à l'aise sur toute la chaîne, de l'analyse métier et du reporting jusqu'au modèle, à l'agent LLM et à l'application déployée en ligne. Plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain, retail).
+Profil **hybride** : à la croisée de la Data Science, de la Data Analyse, de l'IA et du Machine Learning engineering. Je suis à l'aise sur toute la chaîne, de l'analyse métier et du reporting jusqu'au modèle, à l'agent LLM et à l'application déployée en ligne. Plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain).
 
 Je conçois des solutions **de bout en bout** : nettoyage des données, modélisation, mise en production, puis restitution claire aux équipes métier.
 
 Mes terrains de jeu sont larges : **banque et risque de crédit, fraude, assurance, retail et e-commerce, supply chain et prévision de la demande, maintenance prédictive industrielle, énergie, RH, télécom, audiences digitales, agents LLM et RAG, santé et oncologie.**
 
-```python
-profile = {
-    "localisation" : "Paris, France 🗼",
-    "langues"      : ["Français", "English", "العربية"],
-    "approche"     : "SQL d'abord, Python pour orchestrer, un modèle n'a de valeur que s'il est déployé",
-    "passion"      : "Transformer des données brutes en décisions claires"
-}
-```
+<div align="center">
 
-</td>
-<td width="42%" valign="top" align="center">
+| 🎯 **0,946** | 📉 **−45 %** | 🧾 **590 000** | 🛒 **3 M+** | 🚀 **12** |
+|:---:|:---:|:---:|:---:|:---:|
+| AUC détection de fraude | d'erreur de prévision vs référence (WAPE 8,5 %) | transactions analysées | commandes analysées | projets documentés sur GitHub |
 
-<br>
+</div>
 
-> *« Les données ne mentent pas —*
-> *c'est leur interprétation qui fait la différence. »*
-
-<br>
+<table>
+<tr>
+<td width="33%" valign="top">
 
 **🔭 En ce moment**
 
-▸ Risque de crédit — PD / LGD / EAD, provisions IFRS 9, stress test
-▸ RAG sur documents financiers — LangChain · FAISS · Claude · Docling
-▸ Multi-omics & oncologie de précision — SHAP · Streamlit
-▸ **CDI recherché** — Data Science / Analytics / IA · Paris
+▸ Risque de crédit : PD / LGD / EAD, IFRS 9, stress test
+▸ RAG sur documents financiers : LangChain · FAISS · Claude · Docling
+▸ Multi-omics et oncologie de précision
+▸ **CDI recherché** : Data / IA · Paris
+
+</td>
+<td width="33%" valign="top">
+
+**💡 Ce qui me distingue**
+
+▸ Je vais jusqu'au déploiement : chaque projet a son API ou son application
+▸ Je présente mes résultats tels qu'ils sont, **limites comprises**
+▸ Je connais le terrain opérationnel, donc je construis des outils réellement utilisables
+▸ À l'aise du SQL au LLM
+
+</td>
+<td width="33%" valign="top">
+
+**🌍 Langues**
+
+▸ Français : courant (C2)
+▸ English : courant
+▸ العربية : langue maternelle
 
 <br>
 
-![Visitors](https://komarev.com/ghpvc/?username=Suzann-el&color=a78bfa&style=for-the-badge&label=Profil+vu)
+**🧭 Mon approche**
+
+SQL d'abord, Python pour orchestrer, déployer pour valider.
 
 </td>
 </tr>
@@ -60,18 +78,21 @@ profile = {
 
 ---
 
-### ⭐ Projets à la une
+## ⭐ Projets à la une
 
 | Projet | Ce que ça fait | Stack | Liens |
 |--------|----------------|-------|-------|
-| **Credit Risk IFRS 9** | Risque de crédit de bout en bout sur Lending Club : PD / LGD / EAD, provisions IFRS 9, stress test, validation et monitoring. Code industrialisé (`src/`, tests, Docker, CI) | `Python` `scikit-learn` `Docker` `CI` | [→ Repo](https://github.com/Suzann-el/credit-risk-ifrs9) |
-| **FraudShield** | Détection de fraude bancaire sur 590 000 transactions (IEEE-CIS) : LightGBM, **AUC 0,946**, explications SHAP, dashboard Streamlit | `LightGBM` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FraudShield) · [🚀 Démo](https://fraudshieldseh.streamlit.app) |
-| **FinanceRAG** | Questions-réponses sur des documents financiers : pipeline RAG avec recherche vectorielle et LLM | `LangChain` `FAISS` `Claude API` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FinanceRag) · [🚀 Démo](https://financerag-5.streamlit.app) |
-| **MultiOmics Response Predictor** | Prédiction de réponse thérapeutique à partir de données réelles multi-omiques (GDSC2, TCGA-BRCA) : modèles, interprétabilité SHAP, application en ligne. Limites présentées honnêtement | `scikit-learn` `XGBoost` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/Multiomics) · [🚀 Démo](https://multiomicsprediction.streamlit.app) |
-| **TripSense** | Agent LLM qui appelle des outils (météo, devises, distances) pour planifier un voyage | `Claude API` `Tool Use` `Streamlit` | [→ Repo](https://github.com/Suzann-el/LLM_Agentique-TripSense) |
-| **Demand Forecasting** | Prévision de la demande retail (Favorita) : LightGBM global, **WAPE 8,5 %** (−45 % vs référence), intervalles quantiles, simulation de stock, API déployée | `LightGBM` `Prophet` `FastAPI` `Render` | [→ Repo](https://github.com/Suzann-el/demand-forecasting) |
+| 🏦 **Credit Risk IFRS 9** | Risque de crédit de bout en bout sur Lending Club : PD / LGD / EAD, provisions IFRS 9, stress test, validation et monitoring. Code industrialisé (`src/`, tests, Docker, CI) | `Python` `scikit-learn` `Docker` `CI` | [→ Repo](https://github.com/Suzann-el/credit-risk-ifrs9) |
+| 🛡️ **FraudShield** | Détection de fraude bancaire sur 590 000 transactions (IEEE-CIS) : LightGBM, **AUC 0,946**, explications SHAP, dashboard Streamlit | `LightGBM` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FraudShield) · [🚀 Démo](https://fraudshieldseh.streamlit.app) |
+| 📚 **FinanceRAG** | Questions-réponses sur des documents financiers : pipeline RAG avec recherche vectorielle et LLM | `LangChain` `FAISS` `Claude API` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FinanceRag) · [🚀 Démo](https://financerag-5.streamlit.app) |
+| 🧬 **MultiOmics Response Predictor** | Prédiction de réponse thérapeutique à partir de données réelles multi-omiques (GDSC2, TCGA-BRCA) : modèles, interprétabilité SHAP, application en ligne. Limites présentées honnêtement | `scikit-learn` `XGBoost` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/Multiomics) · [🚀 Démo](https://multiomicsprediction.streamlit.app) |
+| 🧳 **TripSense** | Agent LLM qui appelle des outils (météo, devises, distances) pour planifier un voyage | `Claude API` `Tool Use` `Streamlit` | [→ Repo](https://github.com/Suzann-el/LLM_Agentique-TripSense) |
+| 📈 **Demand Forecasting** | Prévision de la demande retail (Favorita) : LightGBM global, **WAPE 8,5 %** (−45 % vs référence), intervalles quantiles, simulation de stock, API déployée | `LightGBM` `Prophet` `FastAPI` `Render` | [→ Repo](https://github.com/Suzann-el/demand-forecasting) |
 
-### 📁 Autres projets
+<details>
+<summary><b>📁 Voir les autres projets</b></summary>
+
+<br>
 
 | Projet | Description | Stack | Lien |
 |--------|-------------|-------|------|
@@ -82,9 +103,11 @@ profile = {
 | **Fruits!** | Pipeline Big Data de classification d'images à grande échelle | `PySpark` `AWS` `MobileNet` | [→ Repo](https://github.com/Suzann-el/DEPLOIEMENT-D-UN-MODELE-DANS-LE-CLOUD-) |
 | **MedRisk** 🔄 | Risque médical : prédiction de réadmission hospitalière | `scikit-learn` `Python` | [→ Repo](https://github.com/Suzann-el/MedRisk) |
 
+</details>
+
 ---
 
-### 🛠️ Stack technique
+## 🛠️ Stack technique
 
 <div align="center">
 
@@ -149,9 +172,11 @@ profile = {
 
 ---
 
-### 📊 Ce que je sais faire concrètement
+---
 
-🤖 **IA & LLM** Agents avec outils (tool use) · RAG (LangChain, FAISS) · API Claude · parsing de documents
+## 📊 Ce que je sais faire concrètement
+
+🤖 **IA et LLM** Agents avec outils (tool use) · RAG (LangChain, FAISS) · API Claude · parsing de documents
 
 🎯 **ML supervisé** Régression · Classification · Random Forest · XGBoost · LightGBM · SVM · validation croisée et rolling-origin · explicabilité SHAP
 
@@ -161,21 +186,21 @@ profile = {
 
 ⏱️ **Prévision** SARIMA · Prophet · LightGBM · intervalles de confiance quantiles
 
-🏦 **Risque & finance** Scoring de crédit · PD / LGD / EAD · IFRS 9 · détection de fraude · GLM actuariel
+🏦 **Risque et finance** Scoring de crédit · PD / LGD / EAD · IFRS 9 · détection de fraude · GLM actuariel
 
-🗄️ **Python, SQL & entrepôts** DuckDB · Snowflake · PostgreSQL · MySQL · SAS · Databricks · modèle en étoile · contrôles qualité
+🗄️ **Python, SQL et entrepôts** DuckDB · Snowflake · PostgreSQL · MySQL · SAS · Databricks · modèle en étoile · contrôles qualité
 
-📈 **BI, reporting & analyse produit** Power BI · DAX · Tableau · Mixpanel · Amplitude · Piano Analytics · ContentSquare · dashboards autonomes
+📈 **BI, reporting et analyse produit** Power BI · DAX · Tableau · Mixpanel · Amplitude · Piano Analytics · ContentSquare · dashboards autonomes
 
-☁️ **MLOps & déploiement** Docker · Kubernetes · FastAPI · MLflow · AWS · Render · Streamlit Community Cloud · Git
+☁️ **MLOps et déploiement** Docker · Kubernetes · FastAPI · MLflow · AWS · Render · Streamlit Community Cloud · Git
 
-🧬 **Santé & multi-omics** RNA-seq · SHAP · interprétabilité · résultats présentés avec leurs limites
+🧬 **Santé et multi-omics** RNA-seq · SHAP · interprétabilité · résultats présentés avec leurs limites
 
 🔐 **Cybersécurité** Certification IBM Cybersécurité
 
 ---
 
-### 🐍 Contributions
+## 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Suzann-el/Suzann-el/output/github-snake-dark.svg" />
@@ -187,9 +212,11 @@ profile = {
 
 <div align="center">
 
+**Un projet en tête ? Une question sur un modèle ? Écrivons-nous.**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=60a5fa)](https://linkedin.com/in/saoussan-e-573546254)
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/Suzann-el)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=80&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer" width="100%"/>
 
 </div>
