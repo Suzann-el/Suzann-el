@@ -18,9 +18,11 @@
 
 ### 👩‍💻 À propos
 
-Data Scientist, Data Analyst, AI Engineer et ML Engineer, avec plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain). Je conçois des solutions **de bout en bout** : du nettoyage des données au modèle, puis à l'application déployée en ligne.
+Profil **hybride** : à la croisée de la Data Science, de la Data Analyse, de l'IA et du Machine Learning engineering. Je suis à l'aise sur toute la chaîne, de l'analyse métier et du reporting jusqu'au modèle, à l'agent LLM et à l'application déployée en ligne. Plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain).
 
-Mes terrains de jeu : **risque de crédit et fraude, agents LLM et RAG, prévision de la demande, retail analytics, IA appliquée à la santé et à l'oncologie.**
+Je conçois des solutions **de bout en bout** : nettoyage des données, modélisation, mise en production, puis restitution claire aux équipes métier.
+
+Mes terrains de jeu sont larges : **banque et risque de crédit, fraude, assurance, retail et e-commerce, supply chain et prévision de la demande, maintenance prédictive industrielle, énergie, RH, télécom, audiences digitales, agents LLM et RAG, santé et oncologie.**
 
 ```python
 profile = {
