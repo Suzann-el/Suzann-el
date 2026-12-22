@@ -18,7 +18,7 @@
 
 ### 👩‍💻 À propos
 
-Profil **hybride** : à la croisée de la Data Science, de la Data Analyse, de l'IA et du Machine Learning engineering. Je suis à l'aise sur toute la chaîne, de l'analyse métier et du reporting jusqu'au modèle, à l'agent LLM et à l'application déployée en ligne. Plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain).
+Profil **hybride** : à la croisée de la Data Science, de la Data Analyse, de l'IA et du Machine Learning engineering. Je suis à l'aise sur toute la chaîne, de l'analyse métier et du reporting jusqu'au modèle, à l'agent LLM et à l'application déployée en ligne. Plus de 3 ans d'expérience en data (luxe, assurance, médias, supply chain, retail).
 
 Je conçois des solutions **de bout en bout** : nettoyage des données, modélisation, mise en production, puis restitution claire aux équipes métier.
 
