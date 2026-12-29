@@ -30,9 +30,9 @@ Mes terrains de jeu sont larges : **banque et risque de crédit, fraude, assuran
 
 <div align="center">
 
-| 🎯 **0,946** | 📉 **−45 %** | 🧾 **590 000** | 🛒 **3 M+** | 🚀 **12** |
+| 🎯 **0,947** | 📉 **−45 %** | 🧾 **590 000** | 🛒 **3 M+** | 🚀 **12** |
 |:---:|:---:|:---:|:---:|:---:|
-| AUC détection de fraude | d'erreur de prévision vs référence (WAPE 8,5 %) | transactions analysées | commandes analysées | projets documentés sur GitHub |
+| AUC détection de fraude | d'erreur de prévision vs référence (WAPE 8,5 %) | transactions dans le jeu IEEE-CIS | commandes analysées | projets documentés sur GitHub |
 
 </div>
 
@@ -43,7 +43,7 @@ Mes terrains de jeu sont larges : **banque et risque de crédit, fraude, assuran
 **🔭 En ce moment**
 
 ▸ Risque de crédit : PD / LGD / EAD, IFRS 9, stress test
-▸ RAG sur documents financiers : LangChain · FAISS · Claude · Docling
+▸ RAG sur documents financiers : LangChain · FAISS · Claude
 ▸ Multi-omics et oncologie de précision
 ▸ **CDI recherché** : Data / IA · Paris
 
@@ -52,7 +52,7 @@ Mes terrains de jeu sont larges : **banque et risque de crédit, fraude, assuran
 
 **💡 Ce qui me distingue**
 
-▸ Je vais jusqu'au déploiement : chaque projet a son API ou son application
+▸ Je vais jusqu'au déploiement : mes projets phares sont accessibles en code, et plusieurs en API ou application en ligne
 ▸ Je présente mes résultats tels qu'ils sont, **limites comprises**
 ▸ Je connais le terrain opérationnel, donc je construis des outils réellement utilisables
 ▸ À l'aise du SQL au LLM
@@ -82,8 +82,8 @@ SQL d'abord, Python pour orchestrer, déployer pour valider.
 
 | Projet | Ce que ça fait | Stack | Liens |
 |--------|----------------|-------|-------|
-| 🏦 **Credit Risk IFRS 9** | Risque de crédit de bout en bout sur Lending Club : PD / LGD / EAD, provisions IFRS 9, stress test, validation et monitoring. Code industrialisé (`src/`, tests, Docker, CI) | `Python` `scikit-learn` `Docker` `CI` | [→ Repo](https://github.com/Suzann-el/credit-risk-ifrs9) |
-| 🛡️ **FraudShield** | Détection de fraude bancaire sur 590 000 transactions (IEEE-CIS) : LightGBM, **AUC 0,946**, explications SHAP, dashboard Streamlit | `LightGBM` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FraudShield) · [🚀 Démo](https://fraudshieldseh.streamlit.app) |
+| 🏦 **Credit Risk IFRS 9** | Risque de crédit de bout en bout, conçu pour Lending Club (résultats publiés sur données synthétiques de démonstration) : PD / LGD / EAD, provisions IFRS 9, stress test, validation et monitoring. Code industrialisé (`src/`, tests, Docker, CI) | `Python` `scikit-learn` `Docker` `CI` | [→ Repo](https://github.com/Suzann-el/credit-risk-ifrs9) |
+| 🛡️ **FraudShield** | Détection de fraude bancaire sur le jeu IEEE-CIS : LightGBM, **AUC 0,947** (validation croisée sur 100 000 transactions), explications SHAP, dashboard Streamlit | `LightGBM` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FraudShield) · [🚀 Démo](https://fraudshieldseh.streamlit.app) |
 | 📚 **FinanceRAG** | Questions-réponses sur des documents financiers : pipeline RAG avec recherche vectorielle et LLM | `LangChain` `FAISS` `Claude API` `Streamlit` | [→ Repo](https://github.com/Suzann-el/FinanceRag) · [🚀 Démo](https://financerag-5.streamlit.app) |
 | 🧬 **MultiOmics Response Predictor** | Prédiction de réponse thérapeutique à partir de données réelles multi-omiques (GDSC2, TCGA-BRCA) : modèles, interprétabilité SHAP, application en ligne. Limites présentées honnêtement | `scikit-learn` `XGBoost` `SHAP` `Streamlit` | [→ Repo](https://github.com/Suzann-el/Multiomics) · [🚀 Démo](https://multiomicsprediction.streamlit.app) |
 | 🧳 **TripSense** | Agent LLM qui appelle des outils (météo, devises, distances) pour planifier un voyage | `Claude API` `Tool Use` `Streamlit` | [→ Repo](https://github.com/Suzann-el/LLM_Agentique-TripSense) |
